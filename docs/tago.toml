@@ -1,0 +1,10 @@
+title       = "huya"
+baseURL     = "https://huya-cli.tamnd.com/"
+description = "Huya (虎牙) live streaming content from the terminal"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/huya-cli"
